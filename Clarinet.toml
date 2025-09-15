@@ -5,6 +5,11 @@ authors = []
 telemetry = true
 cache_dir = './.cache'
 requirements = []
+[contracts.agricultural-knowledge-marketplace]
+path = 'contracts/agricultural-knowledge-marketplace.clar'
+clarity_version = 2
+epoch = 2.5
+
 [contracts.smart-farming-optimization-engine]
 path = 'contracts/smart-farming-optimization-engine.clar'
 clarity_version = 2
